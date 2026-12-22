@@ -1,5 +1,7 @@
 # AI Syllabus Assistant & Calendar Automator
 
+**Try the web app:** https://abdulmoizarfan.github.io/ai-syllabus-assistant/ — drag and drop your syllabus, use your own Claude, ChatGPT or Gemini key (or no key), and get every deadline as Google Calendar events or one `.ics` file. Everything runs in your browser.
+
 An AI-powered Python assistant that reads messy `.pdf` / `.docx` course syllabi, retrieves schedule and grading sections via RAG, extracts every exam, quiz, project, and assignment deadline using an LLM (with an NLP regex fallback), and exports them to `.ics` or syncs directly with the Google Calendar API.
 
 ## Features
@@ -43,3 +45,11 @@ Run `pytest` (they also run on GitHub Actions on every push).
 
 ## License
 MIT © Abdulmoiz Arfan
+
+## Web app (`docs/`)
+A free, single-page version anyone can use, hosted on GitHub Pages:
+- Drag and drop PDF, Word or text syllabi (read in the browser with pdf.js and mammoth).
+- Pick Claude, ChatGPT or Gemini and paste your own API key. It's sent only from your browser to that AI company.
+- A built-in "no key" date finder for simple syllabi.
+- One-click "Add to Google Calendar" links per deadline, or download all of them as an `.ics` file with 1-day reminders.
+- The exact prompt sent to the AI is shown on the page.
